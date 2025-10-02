@@ -1,0 +1,19 @@
+torchrun --standalone --nproc_per_node 8 pretrain_llama.py \
+    --model_config configs/llama_1b.json \
+    --lr 0.001 \
+    --galore_scale 0.25 \
+    --rank 128 \
+    --update_proj_gap 200 \
+    --batch_size 128 \
+    --total_batch_size 1024 \
+    --num_training_steps 20000 \
+    --warmup_steps 2000 \
+    --weight_decay 0 \
+    --dtype bfloat16 \
+    --eval_every 1000 \
+    --beta1 0.9 \
+    --optimizer adamw \
+    --save_dir /data/checkpoint \
+    --save_every 5000 \
+    --grad_clipping 1.0 \
+    --gradient_accumulation 1

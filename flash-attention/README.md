@@ -1,0 +1,1 @@
+This study is based on Flashattention and modifies the following files: ./flash_attn/flash_attn_interface.py, ./flash_attn/modules/block.py, ./flash_attn/modules/mha.py, ./flash_attn/modules/mlp.py, and ./flash_attn/ops/fused_dense.py. No changes were made to other files.
